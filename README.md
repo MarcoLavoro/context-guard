@@ -84,9 +84,28 @@ Everything else is refused with a message that starts with `CONTEXT GUARD`.
 ## Requirements and limits
 
 - Claude Code 2.1.323 or later. Tried on 2.1.358, on Windows; never on macOS or Linux.
-- It has automated tests, but a full handoff in a real session has not been tested yet.
+- A full handoff in a real session has not been tested yet: [see the tests](#tests).
 - If the project sits inside a folder called `pmap`, all of it is writable during the handoff.
 - The token count is the one Claude Code reports: it can lag slightly.
+
+## Tests
+
+Only the automated tests: **33 out of 33 pass**. They imitate a session, they are not a conversation with Claude.
+
+| What they check | Result |
+|---|---|
+| Below the threshold nothing is blocked, above it the tools are | ✅ |
+| After your answer, only the handoff files can be written | ✅ |
+| Paths with `..` can't be used to get out of the map folder | ✅ |
+| The threshold drops by itself if the model would compact earlier | ✅ |
+| `off`, `on`, `reset` and the threshold command do what they say | ✅ |
+| Subagents and sessions with nobody in front are never blocked | ✅ |
+| If the measurement fails, work goes on | ✅ |
+
+**Not tested:** whether Claude writes a good handoff in a real conversation. The mod deliberately doesn't block unattended sessions, so an automatic test with the real Claude can't get there: it takes a person to answer the question.
+
+> [!NOTE]
+> Run on 29 December 2026 with Claude Code 2.1.358 on Windows. To repeat them: `claude plugin test .`
 
 ## What's inside
 

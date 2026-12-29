@@ -81,9 +81,28 @@ Tutto il resto viene negato con un messaggio che comincia con `CONTEXT GUARD`.
 ## Requisiti e limiti
 
 - Claude Code 2.1.323 o successivo. Provata sulla 2.1.358, su Windows; mai su macOS o Linux.
-- Ha i suoi test automatici, ma una consegna completa in una sessione vera non è ancora stata provata.
+- Una consegna completa in una sessione vera non è ancora stata provata: [vedi le prove](#prove).
 - Se il progetto sta dentro una cartella chiamata `pmap`, durante la consegna è tutto scrivibile.
 - Il conteggio dei token è quello che comunica Claude Code: può essere leggermente indietro.
+
+## Prove
+
+Solo i test automatici: **ne passano 33 su 33**. Imitano una sessione, non sono una conversazione con Claude.
+
+| Cosa controllano | Esito |
+|---|---|
+| Sotto la soglia non blocca niente, sopra blocca gli strumenti | ✅ |
+| Dopo la tua risposta si possono scrivere solo i file della consegna | ✅ |
+| Con `..` nei percorsi non si esce dalla cartella della mappa | ✅ |
+| La soglia si abbassa da sola se il modello compatterebbe prima | ✅ |
+| `off`, `on`, `reset` e il comando della soglia fanno quello che dicono | ✅ |
+| Non blocca mai i subagent e le sessioni senza nessuno davanti | ✅ |
+| Se la misura non riesce, il lavoro va avanti | ✅ |
+
+**Non provato:** se Claude scrive una buona consegna in una conversazione vera. La mod non blocca apposta le sessioni senza nessuno davanti, quindi una prova automatica con il vero Claude non ci può arrivare: serve una persona che risponda alla domanda.
+
+> [!NOTE]
+> Fatti il 29 dicembre 2026 con Claude Code 2.1.358 su Windows. Per ripeterli: `claude plugin test .`
 
 ## Cosa c'è dentro
 
