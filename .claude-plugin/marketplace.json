@@ -1,0 +1,14 @@
+{
+  "name": "context-guard",
+  "description": "A mod for Claude Code: past a context threshold it stops the work and asks whether to hand over or continue.",
+  "owner": {
+    "name": "MarcoLavoro"
+  },
+  "plugins": [
+    {
+      "name": "context-guard",
+      "source": "./",
+      "description": "Past a context threshold it blocks the tools, asks the user, and only lets Claude write the handoff (pmap or HANDOFF.md) for the next session."
+    }
+  ]
+}

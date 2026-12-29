@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340" role="img">
+<title>context-guard: Si ferma prima che il contesto si riempia, e ti chiede.</title>
+<rect width="1280" height="340" rx="18" fill="#14171f"/>
+<rect x="800" y="40" width="432" height="260" rx="14" fill="#1c212c" stroke="#323a4a" stroke-width="2" />
+<text x="64" y="92" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="600" fill="#f08a6c" text-anchor="start">Mod per Claude Code</text>
+<text x="62" y="168" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="60" font-weight="700" fill="#f2f0ea" text-anchor="start">context-guard</text>
+<text x="64" y="222" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="400" fill="#a3abba" text-anchor="start">Si ferma prima che il contesto</text>
+<text x="64" y="258" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="400" fill="#a3abba" text-anchor="start">si riempia, e ti chiede.</text>
+<text x="828" y="90" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="23" font-weight="700" fill="#f2f0ea" text-anchor="start">ctx 182k/180k</text>
+<rect x="828" y="112" width="376" height="30" rx="6" fill="none" stroke="#323a4a" stroke-width="2" />
+<rect x="828" y="112" width="305" height="30" rx="6" fill="#f08a6c" stroke="none" stroke-width="2" />
+<path d="M1121 102 v50" fill="none" stroke="#f2f0ea" stroke-width="3" />
+<text x="828" y="196" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="21" font-weight="700" fill="#f2f0ea" text-anchor="start">Chiudo o continuo?</text>
+<rect x="828" y="222" width="176" height="42" rx="6" fill="#f08a6c" stroke="none" stroke-width="2" />
+<text x="916" y="249" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="700" fill="#14171f" text-anchor="middle">consegne</text>
+<rect x="1022" y="222" width="182" height="42" rx="6" fill="none" stroke="#a3abba" stroke-width="2" />
+<text x="1113" y="249" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="400" fill="#f2f0ea" text-anchor="middle">continua</text>
+</svg>

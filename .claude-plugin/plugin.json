@@ -1,0 +1,22 @@
+{
+  "name": "context-guard",
+  "version": "0.3.0",
+  "description": "Oltre una soglia di contesto (default 180k token, adattata alla finestra del modello) blocca i tool, chiede all'utente il passaggio di consegne su pmap e apre una nuova sessione.",
+  "author": {
+    "name": "MarcoLavoro"
+  },
+  "keywords": ["context", "handoff", "guard", "pmap", "session"],
+  "engines": {
+    "claude-code": ">=2.1.323"
+  },
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "thresholdTokens": {
+      "type": "number",
+      "title": "Soglia contesto (token)",
+      "description": "Token di contesto oltre i quali il guard ferma il lavoro e propone l'handoff su pmap. Minimo 10000. Se il modello compatta da solo prima di questo valore, la mod usa una soglia più bassa e lo dice.",
+      "default": 180000,
+      "min": 10000
+    }
+  }
+}
